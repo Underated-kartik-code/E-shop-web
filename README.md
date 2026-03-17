@@ -1,16 +1,46 @@
-# React + Vite
+# 🛍️ TrendMart - React E-Commerce Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive e-commerce web application built using **React**.  
+This project focuses on clean UI design, component-based architecture, and real-world frontend workflows.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+### 🧩 Core Features
+- Product listing (from API)
+- Product detail view
+- Search functionality
+- Category filtering
+- Add to cart
+- Remove from cart
+- Update quantity
+- Cart total calculation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🎨 UI/UX Features
+- Modern responsive design
+- Reusable components
+- Smooth animations & hover effects
+- Clean layout with proper spacing
+- Mobile-friendly interface
 
-## Expanding the ESLint configuration
+### 🔐 Additional Features (Planned / Optional)
+- User authentication
+- Profile page
+- Wishlist
+- Order history
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React (Vite)
+- Tailwind CSS
+- React Router
+- Axios
+
+### API
+- DummyJSON API (Products & Cart simulation)
+
+---
